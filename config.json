@@ -1,0 +1,16 @@
+{
+    "project": "GAN_Image_Generator",
+    "version": "1.0.0",
+    "optimization": {
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "epochs": 100,
+        "early_stopping": true
+    },
+    "model": {
+        "type": "transformer",
+        "layers": 12,
+        "heads": 8,
+        "embedding_dim": 512
+    }
+}
